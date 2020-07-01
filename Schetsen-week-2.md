@@ -1,4 +1,4 @@
-## Schetsen `week 2`
+## Schetsen week 2
 ### Grafiek voor de kinderen
 #### Versie 1
 ![d1](https://github.com/kylebot0/foxfit/blob/master/wiki-assets/Dagdoelen/Dagdoel_1.png)
