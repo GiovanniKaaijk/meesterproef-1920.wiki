@@ -1,4 +1,3 @@
-## Schetsen `week 1`
 #### Activiteit per intensiteit - horizontaal staafdiagram
 ![](https://raw.githubusercontent.com/kylebot0/foxfit/master/wiki-assets/Datavis2.png)
 ![](https://raw.githubusercontent.com/kylebot0/foxfit/master/wiki-assets/Line-chart1.png)
