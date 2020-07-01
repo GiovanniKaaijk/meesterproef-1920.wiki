@@ -1,6 +1,7 @@
 Tijdens het project liepen wij helaas tegen enkele problemen aan die het proces van het project iets benadeeld hebben. De problemen waar wij tegenaan liepen waren als volgt:
 
-## Testen
-Doordat wij 
+## Testen & contact
+Doordat wij aan dit project zijn gestart in de corona periode, hebben wij niet kunnen testen. Er geen fysieke contactmomenten meer, waardoor testen lastig ging. Ook was er geen zorgbegeleider beschikbaar om eens met ons in een call naar de ontwerpen te kijken. Het hielp wel dat Annette onderzoek had gedaan naar de zorgbegeleiders en goed wist wat zij precies wilde hebben, de wekelijkse call stuurde ons in een goede richting. Uiteindelijk hebben wij het idee dat wij een goed concept neer hebben gezet, al kunnen we dat niet onderbouwen. Er zullen eerst gebruikerstests gedaan moeten worden, voordat wij dit kunnen concluderen.
 
 ## Uitdaging
+Aan het begin van het project zagen wij na de debriefing te hebben gemaak weinig technische uitdaging in dit project. Dit kwam omdat wij alle 3 best ervaren waren met Javascript en D3. Aan het begin zijn wij dus oplossingen gaan zoeken in het technisch uitdagender maken van het project, hier hebben wij vervolgens plannen voor gemaakt. Hierbij kwamen wij uit op het verbeteren van de beveiliging en de privacy van de data. Echter hebben wij dit later niet uitgewerkt, uiteindelijk zat er genoeg uitdaging buiten het technische gedeelte. Daarom is dit wat zonde geweest van onze tijd.
